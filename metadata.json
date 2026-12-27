@@ -1,0 +1,6 @@
+{
+  "name": "Enterprise AI-EDSS",
+  "description": "AI-powered Enterprise Decision Support System for supply chain optimization, cashflow budgeting, PDF policy RAG, and role-based financial advisory.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
